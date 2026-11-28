@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "曇り空の冬空の下、変わりゆくルールと暮らしの節目を歩く",
+    "summary": "今週各地で起きたルールや仕組みのアップデートを紐解き、変化する世界と日常の接点を見つめ直す。",
+    "genre": "今週の総集編と深掘り",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261129/radio-2026-11-29.mp3",
+    "script_url": "scripts/2026-11-29.md",
+    "size": 10866188,
+    "duration": 1810,
+    "published": "2026-11-28T22:56:01.144493+00:00"
+  },
+  {
     "date": "2026-11-28",
     "title": "雨の街を彩る五感の記憶と、光が紡ぐ言葉たち",
     "summary": "目に見えない感覚や歴史をアートと言葉で可視化し、日常の解像度を上げる散歩道",
@@ -647,16 +658,5 @@
     "size": 9106653,
     "duration": 1517,
     "published": "2026-09-27T19:54:19.551443+00:00"
-  },
-  {
-    "date": "2026-09-27",
-    "title": "秋雨の朝、経済の数字の裏側と新しいモビリティの行方",
-    "summary": "今週の経済トピックと自動車業界の動向を総集編として深く読み解く",
-    "genre": "今週の総集編と深掘り",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20260927/radio-2026-09-27.mp3",
-    "script_url": "scripts/2026-09-27.md",
-    "size": 9764877,
-    "duration": 1627,
-    "published": "2026-09-26T19:23:21.324594+00:00"
   }
 ]
