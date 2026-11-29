@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "冷たい風の朝に解き明かす、政治の『言葉』と『お金』の裏構造",
+    "summary": "表面的なニュースの裏に潜む利益・制度・世論誘導の力学を読み解く",
+    "genre": "政治・時事ニュース解説",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261130/radio-2026-11-30.mp3",
+    "script_url": "scripts/2026-11-30.md",
+    "size": 11307404,
+    "duration": 1884,
+    "published": "2026-11-29T22:55:16.493699+00:00"
+  },
+  {
     "date": "2026-11-29",
     "title": "曇り空の冬空の下、変わりゆくルールと暮らしの節目を歩く",
     "summary": "今週各地で起きたルールや仕組みのアップデートを紐解き、変化する世界と日常の接点を見つめ直す。",
@@ -647,16 +658,5 @@
     "size": 9398685,
     "duration": 1566,
     "published": "2026-09-28T22:22:53.509189+00:00"
-  },
-  {
-    "date": "2026-09-28",
-    "title": "雨の朝、支持率の数字の先に見える「この国の輪郭」",
-    "summary": "外圧と内政の交差点で、私たちが「足元の自立」を取り戻すための選択",
-    "genre": "政治・時事ニュース解説",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20260928/radio-2026-09-28.mp3",
-    "script_url": "scripts/2026-09-28.md",
-    "size": 9106653,
-    "duration": 1517,
-    "published": "2026-09-27T19:54:19.551443+00:00"
   }
 ]

@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:56:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:55:16 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-11-30 冷たい風の朝に解き明かす、政治の『言葉』と『お金』の裏構造</title>
+      <description>表面的なニュースの裏に潜む利益・制度・世論誘導の力学を読み解く</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261130/radio-2026-11-30.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261130/radio-2026-11-30.mp3" length="11307404" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 22:55:16 +0000</pubDate>
+      <itunes:duration>00:31:24</itunes:duration>
+    </item>
     <item>
       <title>2026-11-29 曇り空の冬空の下、変わりゆくルールと暮らしの節目を歩く</title>
       <description>今週各地で起きたルールや仕組みのアップデートを紐解き、変化する世界と日常の接点を見つめ直す。</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20260929/radio-2026-09-29.mp3" length="9398685" type="audio/mpeg"/>
       <pubDate>Mon, 28 Sep 2026 22:22:53 +0000</pubDate>
       <itunes:duration>00:26:06</itunes:duration>
-    </item>
-    <item>
-      <title>2026-09-28 雨の朝、支持率の数字の先に見える「この国の輪郭」</title>
-      <description>外圧と内政の交差点で、私たちが「足元の自立」を取り戻すための選択</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20260928/radio-2026-09-28.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20260928/radio-2026-09-28.mp3" length="9106653" type="audio/mpeg"/>
-      <pubDate>Sun, 27 Sep 2026 19:54:19 +0000</pubDate>
-      <itunes:duration>00:25:17</itunes:duration>
     </item>
   </channel>
 </rss>
