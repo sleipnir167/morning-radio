@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:12:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:05:53 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-04 国境を越える価値の輪郭：世界の記憶と未来を編む朝</title>
+      <description>文化や歴史の「価値」を誰がどう定義し残すのかという、世界の情熱と葛藤を辿る</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261204/radio-2026-12-04.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261204/radio-2026-12-04.mp3" length="9057116" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 19:05:53 +0000</pubDate>
+      <itunes:duration>00:25:09</itunes:duration>
+    </item>
     <item>
       <title>2026-12-02 古代の土と地下の15億年：足元に眠る時間のレイヤーを辿る朝</title>
       <description>地球の深い地質から古代都市の遺構まで、足元の歴史と物質の記憶を紐解く</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261002/radio-2026-10-02.mp3" length="8115645" type="audio/mpeg"/>
       <pubDate>Thu, 01 Oct 2026 21:12:12 +0000</pubDate>
       <itunes:duration>00:22:32</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-01 秋曇の朝に紐解く、骨格筋の代謝と眠りの新事実</title>
-      <description>健康と睡眠の本質に迫り、からだのメカニズムをアップデートする</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261001/radio-2026-10-01.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261001/radio-2026-10-01.mp3" length="9470109" type="audio/mpeg"/>
-      <pubDate>Wed, 30 Sep 2026 21:20:16 +0000</pubDate>
-      <itunes:duration>00:26:18</itunes:duration>
     </item>
   </channel>
 </rss>
