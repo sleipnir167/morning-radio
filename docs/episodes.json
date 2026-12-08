@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "雨の東京を歩く朝、宇宙の深淵とAIの裏側を覗く",
+    "summary": "最先端の観測技術とAIが映し出す、見えない世界の構造",
+    "genre": "科学・テクノロジー",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261208/radio-2026-12-08.mp3",
+    "script_url": "scripts/2026-12-08.md",
+    "size": 8997068,
+    "duration": 1499,
+    "published": "2026-12-08T05:20:39.166148+00:00"
+  },
+  {
     "date": "2026-12-06",
     "title": "雨煙る冬の朝に辿る、今週のニュースと変わりゆくルールの深層",
     "summary": "一週間の多様な出来事を「価値の再定義と更新」という一本の軸で読み解く",
@@ -647,16 +658,5 @@
     "size": 11412093,
     "duration": 1901,
     "published": "2026-10-04T19:52:04.069158+00:00"
-  },
-  {
-    "date": "2026-10-04",
-    "title": "冷たい秋曇りの朝に、私の言葉とからだの温度を確かめる散歩道",
-    "summary": "デジタルと効率の時代に、私たちが手触りのある身体感覚と対話を取り戻すための深掘り",
-    "genre": "今週の総集編と深掘り",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261004/radio-2026-10-04.mp3",
-    "script_url": "scripts/2026-10-04.md",
-    "size": 11293437,
-    "duration": 1882,
-    "published": "2026-10-03T19:29:38.327018+00:00"
   }
 ]

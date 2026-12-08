@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:52:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:20:39 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-08 雨の東京を歩く朝、宇宙の深淵とAIの裏側を覗く</title>
+      <description>最先端の観測技術とAIが映し出す、見えない世界の構造</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261208/radio-2026-12-08.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261208/radio-2026-12-08.mp3" length="8997068" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 05:20:39 +0000</pubDate>
+      <itunes:duration>00:24:59</itunes:duration>
+    </item>
     <item>
       <title>2026-12-06 雨煙る冬の朝に辿る、今週のニュースと変わりゆくルールの深層</title>
       <description>一週間の多様な出来事を「価値の再定義と更新」という一本の軸で読み解く</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261005/radio-2026-10-05.mp3" length="11412093" type="audio/mpeg"/>
       <pubDate>Sun, 04 Oct 2026 19:52:04 +0000</pubDate>
       <itunes:duration>00:31:41</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-04 冷たい秋曇りの朝に、私の言葉とからだの温度を確かめる散歩道</title>
-      <description>デジタルと効率の時代に、私たちが手触りのある身体感覚と対話を取り戻すための深掘り</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261004/radio-2026-10-04.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261004/radio-2026-10-04.mp3" length="11293437" type="audio/mpeg"/>
-      <pubDate>Sat, 03 Oct 2026 19:29:38 +0000</pubDate>
-      <itunes:duration>00:31:22</itunes:duration>
     </item>
   </channel>
 </rss>
