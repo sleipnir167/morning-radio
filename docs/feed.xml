@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:20:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:03:09 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-09 冷たい雨の街を歩きながら、土地と歴史が秘めた『記憶の層』を解き明かす朝</title>
+      <description>ニュースが映す現代の分断から、土木・遺跡・人骨が語る歴史と地理の構造へ</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261209/radio-2026-12-09.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261209/radio-2026-12-09.mp3" length="11075132" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 02:03:09 +0000</pubDate>
+      <itunes:duration>00:30:45</itunes:duration>
+    </item>
     <item>
       <title>2026-12-08 雨の東京を歩く朝、宇宙の深淵とAIの裏側を覗く</title>
       <description>最先端の観測技術とAIが映し出す、見えない世界の構造</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261006/radio-2026-10-06.mp3" length="11356221" type="audio/mpeg"/>
       <pubDate>Mon, 05 Oct 2026 23:03:15 +0000</pubDate>
       <itunes:duration>00:31:32</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-05 冷たい雨雲が広がる朝に、私たちの財布と未来を守る「政治の言葉」を読み解く</title>
-      <description>経済の嵐と政治の歪みを見つめ、私たちの手元にある「生活の手応え」を確かめる</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261005/radio-2026-10-05.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261005/radio-2026-10-05.mp3" length="11412093" type="audio/mpeg"/>
-      <pubDate>Sun, 04 Oct 2026 19:52:04 +0000</pubDate>
-      <itunes:duration>00:31:41</itunes:duration>
     </item>
   </channel>
 </rss>
