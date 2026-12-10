@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "雨の冷え込みに身体の仕組みを紐解く：眠りと腸と食の科学",
+    "summary": "冷えや睡眠不足が引き起こすからだの連鎖反応を知り冬の心身を賢く整える",
+    "genre": "健康・からだと睡眠",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261210/radio-2026-12-10.mp3",
+    "script_url": "scripts/2026-12-10.md",
+    "size": 11162252,
+    "duration": 1860,
+    "published": "2026-12-10T06:27:07.414383+00:00"
+  },
+  {
     "date": "2026-12-09",
     "title": "冷たい雨の街を歩きながら、土地と歴史が秘めた『記憶の層』を解き明かす朝",
     "summary": "ニュースが映す現代の分断から、土木・遺跡・人骨が語る歴史と地理の構造へ",
@@ -647,16 +658,5 @@
     "size": 9319917,
     "duration": 1553,
     "published": "2026-10-06T21:10:28.735913+00:00"
-  },
-  {
-    "date": "2026-10-06",
-    "title": "光で脳を操り、量子で人を導く。現実世界を「書き換える」科学の歩幅",
-    "summary": "物理世界を情報でハックし、最適化するテクノロジーの最前線",
-    "genre": "科学・テクノロジー",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261006/radio-2026-10-06.mp3",
-    "script_url": "scripts/2026-10-06.md",
-    "size": 11356221,
-    "duration": 1892,
-    "published": "2026-10-05T23:03:15.273980+00:00"
   }
 ]
