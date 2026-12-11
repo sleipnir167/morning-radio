@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:27:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:15:19 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-11 タップから注ぐ日本の味と、欧州が書き換える社会のルール</title>
+      <description>日本の日常が海外で変容する面白さと、ヨーロッパが主導する未来の社会ルールの深層</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261211/radio-2026-12-11.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261211/radio-2026-12-11.mp3" length="10796492" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 08:15:19 +0000</pubDate>
+      <itunes:duration>00:29:59</itunes:duration>
+    </item>
     <item>
       <title>2026-12-10 雨の冷え込みに身体の仕組みを紐解く：眠りと腸と食の科学</title>
       <description>冷えや睡眠不足が引き起こすからだの連鎖反応を知り冬の心身を賢く整える</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261008/radio-2026-10-08.mp3" length="10731405" type="audio/mpeg"/>
       <pubDate>Wed, 07 Oct 2026 21:37:33 +0000</pubDate>
       <itunes:duration>00:29:48</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-07 時を掘る朝。足元の土と古文書に刻まれた人間模様</title>
-      <description>地球の表面と地下に眠る歴史の痕跡を手がかりに、人間の営みと発見の構造を解き明かす</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261007/radio-2026-10-07.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261007/radio-2026-10-07.mp3" length="9319917" type="audio/mpeg"/>
-      <pubDate>Tue, 06 Oct 2026 21:10:28 +0000</pubDate>
-      <itunes:duration>00:25:53</itunes:duration>
     </item>
   </channel>
 </rss>
