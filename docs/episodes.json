@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "紙を食む虫の羽音から、音のない雪景色へ",
+    "summary": "言葉や音が捉える気配と、保存され受け継がれる文化の記憶を巡る朝",
+    "genre": "カルチャー・アート・ことば",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261212/radio-2026-12-12.mp3",
+    "script_url": "scripts/2026-12-12.md",
+    "size": 10748396,
+    "duration": 1791,
+    "published": "2026-12-12T08:22:59.969947+00:00"
+  },
+  {
     "date": "2026-12-11",
     "title": "タップから注ぐ日本の味と、欧州が書き換える社会のルール",
     "summary": "日本の日常が海外で変容する面白さと、ヨーロッパが主導する未来の社会ルールの深層",
@@ -647,16 +658,5 @@
     "size": 10586397,
     "duration": 1764,
     "published": "2026-10-08T21:33:35.831724+00:00"
-  },
-  {
-    "date": "2026-10-08",
-    "title": "秋晴れの朝に知る、細胞の自浄と睡眠の深遠なメカニズム",
-    "summary": "ミクロな細胞の働きから睡眠の科学まで、からだが持つ自律システムを読み解く",
-    "genre": "健康・からだと睡眠",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261008/radio-2026-10-08.mp3",
-    "script_url": "scripts/2026-10-08.md",
-    "size": 10731405,
-    "duration": 1788,
-    "published": "2026-10-07T21:37:33.957279+00:00"
   }
 ]
