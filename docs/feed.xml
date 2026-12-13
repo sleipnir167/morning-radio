@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:05:14 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-13 雨上がりの日曜に巡る、一週間という時速と記憶の深層</title>
+      <description>「一週間」という節目がもたらす変化のサイクルと日常の裏にある仕組みを解き明かす</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261213/radio-2026-12-13.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261213/radio-2026-12-13.mp3" length="11147420" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 08:05:14 +0000</pubDate>
+      <itunes:duration>00:30:57</itunes:duration>
+    </item>
     <item>
       <title>2026-12-12 紙を食む虫の羽音から、音のない雪景色へ</title>
       <description>言葉や音が捉える気配と、保存され受け継がれる文化の記憶を巡る朝</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261010/radio-2026-10-10.mp3" length="11184429" type="audio/mpeg"/>
       <pubDate>Fri, 09 Oct 2026 21:17:09 +0000</pubDate>
       <itunes:duration>00:31:04</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-09 海を渡る言葉と手仕事、世界が編み直す日本の音と風土</title>
-      <description>国境を越えた言葉や音楽、伝統が、異文化と出会って新たな意味を獲得する物語</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261009/radio-2026-10-09.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261009/radio-2026-10-09.mp3" length="10586397" type="audio/mpeg"/>
-      <pubDate>Thu, 08 Oct 2026 21:33:35 +0000</pubDate>
-      <itunes:duration>00:29:24</itunes:duration>
     </item>
   </channel>
 </rss>
