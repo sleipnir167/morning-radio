@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "980キロを渡った黒曜石と、歴史が都市に遺した「白地図の穴」",
+    "summary": "「移動と境界」を鍵に、人とモノが土地に刻んだ歴史の仕組みを紐解く",
+    "genre": "歴史・地理の雑学",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261216/radio-2026-12-16.mp3",
+    "script_url": "scripts/2026-12-16.md",
+    "size": 10902476,
+    "duration": 1817,
+    "published": "2026-12-16T08:07:34.220892+00:00"
+  },
+  {
     "date": "2026-12-15",
     "title": "霧雨の街を歩きながら、見えない壁と技術のゆくえを巡る朝",
     "summary": "強固なバリアの突破からAI前提の社会まで、科学が拓く新たな境界線を思索する",
@@ -647,16 +658,5 @@
     "size": 8854221,
     "duration": 1475,
     "published": "2026-10-13T21:26:50.143632+00:00"
-  },
-  {
-    "date": "2026-10-12",
-    "title": "秋晴れの朝に読み解く政治の力学、言葉の罠と社会の選択",
-    "summary": "政治の言葉や制度がいかに世論を動かし、私たちの現実と優先順位形作っているかを解く",
-    "genre": "政治・時事ニュース解説",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261012/radio-2026-10-12.mp3",
-    "script_url": "scripts/2026-10-12.md",
-    "size": 9348717,
-    "duration": 1558,
-    "published": "2026-10-11T20:33:46.866338+00:00"
   }
 ]
