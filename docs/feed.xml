@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:07:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:23:41 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-17 冷気と身体を整える朝に考える、眠りの「固定費」論とからだの科学</title>
+      <description>今季最強寒波の到来を前に、眠りと身体を「生活の余白」ではなく「一番の土台」として再定義する</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261217/radio-2026-12-17.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261217/radio-2026-12-17.mp3" length="11402588" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 23:23:41 +0000</pubDate>
+      <itunes:duration>00:31:40</itunes:duration>
+    </item>
     <item>
       <title>2026-12-16 980キロを渡った黒曜石と、歴史が都市に遺した「白地図の穴」</title>
       <description>「移動と境界」を鍵に、人とモノが土地に刻んだ歴史の仕組みを紐解く</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261015/radio-2026-10-15.mp3" length="9062013" type="audio/mpeg"/>
       <pubDate>Wed, 14 Oct 2026 20:20:39 +0000</pubDate>
       <itunes:duration>00:25:10</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-14 消えた伝説と土の中の記憶、時を旅する秋の散歩道</title>
-      <description>失われた古代のロマンと、私たちが足元の歴史に魅了される理由</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261014/radio-2026-10-14.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261014/radio-2026-10-14.mp3" length="8854221" type="audio/mpeg"/>
-      <pubDate>Tue, 13 Oct 2026 21:26:50 +0000</pubDate>
-      <itunes:duration>00:24:35</itunes:duration>
     </item>
   </channel>
 </rss>
