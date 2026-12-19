@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "冷たい雨の日曜に紐解く、1週間のニュースの深層と明日の足音",
+    "summary": "1週間の出来事の背景にある仕組みを読み解き、変化する日常を自分の歩幅に引き寄せる",
+    "genre": "今週の総集編と深掘り",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261220/radio-2026-12-20.mp3",
+    "script_url": "scripts/2026-12-20.md",
+    "size": 10736588,
+    "duration": 1789,
+    "published": "2026-12-19T20:18:45.009796+00:00"
+  },
+  {
     "date": "2026-12-18",
     "title": "冷えた曇り空の朝に巡る、世界のルール改定と混ざり合う文化",
     "summary": "世界の制度や境界線が塗り替えられる中で、異文化が融合し新しく生まれる価値を探る",
@@ -647,16 +658,5 @@
     "size": 10426125,
     "duration": 1737,
     "published": "2026-10-16T19:49:38.579881+00:00"
-  },
-  {
-    "date": "2026-10-16",
-    "title": "名前や味が国を越える朝。異文化が織りなす世界と自分の足音",
-    "summary": "文化や言葉が国境を越えるとき、なぜ形を変え新しい価値を生み出すのかを読み解く。",
-    "genre": "海外の話題・異文化",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261016/radio-2026-10-16.mp3",
-    "script_url": "scripts/2026-10-16.md",
-    "size": 11025597,
-    "duration": 1837,
-    "published": "2026-10-16T00:03:38.326807+00:00"
   }
 ]
