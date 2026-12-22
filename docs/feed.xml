@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:14:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:50:20 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-23 冷たい冬雨の朝、濡れた土の下に眠る「記憶の地層」を歩く</title>
+      <description>極限の乾燥から湿潤な日本まで、地形と気候が守り・暴く歴史の謎</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261223/radio-2026-12-23.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261223/radio-2026-12-23.mp3" length="10890092" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:50:20 +0000</pubDate>
+      <itunes:duration>00:30:14</itunes:duration>
+    </item>
     <item>
       <title>2026-12-22 冷え込む冬の朝に問う、AI主権とデータのゆくえ</title>
       <description>量子・AI時代に技術の主導権と自社データをどう守るか</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261020/radio-2026-10-20.mp3" length="10408269" type="audio/mpeg"/>
       <pubDate>Mon, 19 Oct 2026 21:24:24 +0000</pubDate>
       <itunes:duration>00:28:54</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-19 言葉と数が動かす政治、そのカラクリを歩く</title>
-      <description>政治の「数」「言葉」「制度」の裏側を紐解き、日常との接点を見つめ直す</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261019/radio-2026-10-19.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261019/radio-2026-10-19.mp3" length="10533117" type="audio/mpeg"/>
-      <pubDate>Sun, 18 Oct 2026 18:52:31 +0000</pubDate>
-      <itunes:duration>00:29:15</itunes:duration>
     </item>
   </channel>
 </rss>
