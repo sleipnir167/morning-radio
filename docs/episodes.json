@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "雨のイブに知る、からだの脱力と眠りの再設計",
+    "summary": "無理な緊張を手放し、からだと脳を本当に休ませる科学",
+    "genre": "健康・からだと睡眠",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261224/radio-2026-12-24.mp3",
+    "script_url": "scripts/2026-12-24.md",
+    "size": 11263484,
+    "duration": 1877,
+    "published": "2026-12-23T21:38:54.084756+00:00"
+  },
+  {
     "date": "2026-12-23",
     "title": "冷たい冬雨の朝、濡れた土の下に眠る「記憶の地層」を歩く",
     "summary": "極限の乾燥から湿潤な日本まで、地形と気候が守り・暴く歴史の謎",
@@ -647,16 +658,5 @@
     "size": 10138125,
     "duration": 1689,
     "published": "2026-10-20T20:13:39.954602+00:00"
-  },
-  {
-    "date": "2026-10-20",
-    "title": "霧雨の朝に開く、かたちと知能のルーツを探る科学の旅",
-    "summary": "最先端科学が解き明かす「見えない仕組み」と「はじまりのかたち」",
-    "genre": "科学・テクノロジー",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261020/radio-2026-10-20.mp3",
-    "script_url": "scripts/2026-10-20.md",
-    "size": 10408269,
-    "duration": 1734,
-    "published": "2026-10-19T21:24:24.112786+00:00"
   }
 ]
