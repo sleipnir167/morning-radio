@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:32:45 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-25 冷たい雨のクリスマス、満月の余韻と世界を巡る「伝統と変化」の足音</title>
+      <description>デジタルとグローバル化の波の中で、世界の人々がいかに伝統を捉え直し新しい文化を育んでいるか</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261225/radio-2026-12-25.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261225/radio-2026-12-25.mp3" length="10553276" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 21:32:45 +0000</pubDate>
+      <itunes:duration>00:29:18</itunes:duration>
+    </item>
     <item>
       <title>2026-12-24 雨のイブに知る、からだの脱力と眠りの再設計</title>
       <description>無理な緊張を手放し、からだと脳を本当に休ませる科学</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261022/radio-2026-10-22.mp3" length="10659837" type="audio/mpeg"/>
       <pubDate>Wed, 21 Oct 2026 20:29:23 +0000</pubDate>
       <itunes:duration>00:29:36</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-21 足音の下に眠るタイムカプセル、土と海が語る人類の物語</title>
-      <description>時間の風化を免れた土や海の痕跡から、教科書には載らない人類の生々しい営みを紐解く</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261021/radio-2026-10-21.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261021/radio-2026-10-21.mp3" length="10138125" type="audio/mpeg"/>
-      <pubDate>Tue, 20 Oct 2026 20:13:39 +0000</pubDate>
-      <itunes:duration>00:28:09</itunes:duration>
     </item>
   </channel>
 </rss>
