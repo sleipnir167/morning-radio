@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "言葉と音の境目を歩く朝――記録の言い換えから坂本龍一の旋律まで",
+    "summary": "公式の記録、既存枠組みの破壊、音を届ける権利まで「表現者が残す足跡」を辿る",
+    "genre": "カルチャー・アート・ことば",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261226/radio-2026-12-26.mp3",
+    "script_url": "scripts/2026-12-26.md",
+    "size": 11109980,
+    "duration": 1851,
+    "published": "2026-12-25T21:40:22.295960+00:00"
+  },
+  {
     "date": "2026-12-25",
     "title": "冷たい雨のクリスマス、満月の余韻と世界を巡る「伝統と変化」の足音",
     "summary": "デジタルとグローバル化の波の中で、世界の人々がいかに伝統を捉え直し新しい文化を育んでいるか",
@@ -647,16 +658,5 @@
     "size": 10644285,
     "duration": 1774,
     "published": "2026-10-23T20:47:43.633674+00:00"
-  },
-  {
-    "date": "2026-10-22",
-    "title": "睡眠負債をリセットする朝、からだと自律神経の声を聴く散歩道",
-    "summary": "自律神経と睡眠の仕組みを理解し、日々の選択で心身のパフォーマンスを取り戻す",
-    "genre": "健康・からだと睡眠",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261022/radio-2026-10-22.mp3",
-    "script_url": "scripts/2026-10-22.md",
-    "size": 10659837,
-    "duration": 1776,
-    "published": "2026-10-21T20:29:23.610595+00:00"
   }
 ]

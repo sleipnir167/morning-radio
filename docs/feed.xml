@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:40:22 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-26 言葉と音の境目を歩く朝――記録の言い換えから坂本龍一の旋律まで</title>
+      <description>公式の記録、既存枠組みの破壊、音を届ける権利まで「表現者が残す足跡」を辿る</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261226/radio-2026-12-26.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261226/radio-2026-12-26.mp3" length="11109980" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 21:40:22 +0000</pubDate>
+      <itunes:duration>00:30:51</itunes:duration>
+    </item>
     <item>
       <title>2026-12-25 冷たい雨のクリスマス、満月の余韻と世界を巡る「伝統と変化」の足音</title>
       <description>デジタルとグローバル化の波の中で、世界の人々がいかに伝統を捉え直し新しい文化を育んでいるか</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261024/radio-2026-10-24.mp3" length="10644285" type="audio/mpeg"/>
       <pubDate>Fri, 23 Oct 2026 20:47:43 +0000</pubDate>
       <itunes:duration>00:29:34</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-22 睡眠負債をリセットする朝、からだと自律神経の声を聴く散歩道</title>
-      <description>自律神経と睡眠の仕組みを理解し、日々の選択で心身のパフォーマンスを取り戻す</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261022/radio-2026-10-22.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261022/radio-2026-10-22.mp3" length="10659837" type="audio/mpeg"/>
-      <pubDate>Wed, 21 Oct 2026 20:29:23 +0000</pubDate>
-      <itunes:duration>00:29:36</itunes:duration>
     </item>
   </channel>
 </rss>
