@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:40:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:25:37 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-27 氷点下の朝に辿る、モノづくりの未来と変わりゆく世界の足音</title>
+      <description>1週間のニュースの深層を紐解き、過酷な環境を切り拓く知恵と暮らしの選択肢を見つめ直す</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261227/radio-2026-12-27.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261227/radio-2026-12-27.mp3" length="10937324" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 20:25:37 +0000</pubDate>
+      <itunes:duration>00:30:22</itunes:duration>
+    </item>
     <item>
       <title>2026-12-26 言葉と音の境目を歩く朝――記録の言い換えから坂本龍一の旋律まで</title>
       <description>公式の記録、既存枠組みの破壊、音を届ける権利まで「表現者が残す足跡」を辿る</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261025/radio-2026-10-25.mp3" length="9485373" type="audio/mpeg"/>
       <pubDate>Sat, 24 Oct 2026 18:59:16 +0000</pubDate>
       <itunes:duration>00:26:20</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-24 雨音とページをめくる音。秋の散歩道で出会う言葉とアート</title>
-      <description>静かな秋雨の朝、言葉とアートが切り拓く日常の余白と自分の声を聴く</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261024/radio-2026-10-24.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261024/radio-2026-10-24.mp3" length="10644285" type="audio/mpeg"/>
-      <pubDate>Fri, 23 Oct 2026 20:47:43 +0000</pubDate>
-      <itunes:duration>00:29:34</itunes:duration>
     </item>
   </channel>
 </rss>
