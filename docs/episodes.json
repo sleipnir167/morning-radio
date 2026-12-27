@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "氷点下の朝に問う、政治のルールと暮らしの境界線",
+    "summary": "統計不正から国際法益まで、私たちの日常を動かす「制度の裏側」を解き明かす",
+    "genre": "政治・時事ニュース解説",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261228/radio-2026-12-28.mp3",
+    "script_url": "scripts/2026-12-28.md",
+    "size": 10853084,
+    "duration": 1808,
+    "published": "2026-12-27T20:59:42.637638+00:00"
+  },
+  {
     "date": "2026-12-27",
     "title": "氷点下の朝に辿る、モノづくりの未来と変わりゆく世界の足音",
     "summary": "1週間のニュースの深層を紐解き、過酷な環境を切り拓く知恵と暮らしの選択肢を見つめ直す",
@@ -647,16 +658,5 @@
     "size": 10989741,
     "duration": 1831,
     "published": "2026-10-25T19:21:09.428288+00:00"
-  },
-  {
-    "date": "2026-10-25",
-    "title": "数字と企業と暮らしの交差点、今週の経済総集編",
-    "summary": "今週の経済ニュースと企業動向から読み解く、私たちの暮らしの現在地",
-    "genre": "今週の総集編と深掘り",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261025/radio-2026-10-25.mp3",
-    "script_url": "scripts/2026-10-25.md",
-    "size": 9485373,
-    "duration": 1580,
-    "published": "2026-10-24T18:59:16.981717+00:00"
   }
 ]
