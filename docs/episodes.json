@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "技術が拓く宇宙の街と、言葉を覚える脳の不思議",
+    "summary": "最先端AIから宇宙建築、言語獲得まで、技術と科学が拡張する人間の可能性",
+    "genre": "科学・テクノロジー",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261229/radio-2026-12-29.mp3",
+    "script_url": "scripts/2026-12-29.md",
+    "size": 10749548,
+    "duration": 1791,
+    "published": "2026-12-29T00:52:54.553660+00:00"
+  },
+  {
     "date": "2026-12-28",
     "title": "氷点下の朝に問う、政治のルールと暮らしの境界線",
     "summary": "統計不正から国際法益まで、私たちの日常を動かす「制度の裏側」を解き明かす",
@@ -647,16 +658,5 @@
     "size": 10253325,
     "duration": 1708,
     "published": "2026-10-26T21:19:55.917063+00:00"
-  },
-  {
-    "date": "2026-10-26",
-    "title": "雨の月曜日、強い言葉と生活実感のあいだを歩く政治学",
-    "summary": "政策のカラクリと「強い言葉」の裏側を見通し、生活者としての判断力を養う",
-    "genre": "政治・時事ニュース解説",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261026/radio-2026-10-26.mp3",
-    "script_url": "scripts/2026-10-26.md",
-    "size": 10989741,
-    "duration": 1831,
-    "published": "2026-10-25T19:21:09.428288+00:00"
   }
 ]

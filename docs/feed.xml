@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:59:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:52:54 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-29 技術が拓く宇宙の街と、言葉を覚える脳の不思議</title>
+      <description>最先端AIから宇宙建築、言語獲得まで、技術と科学が拡張する人間の可能性</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261229/radio-2026-12-29.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261229/radio-2026-12-29.mp3" length="10749548" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 00:52:54 +0000</pubDate>
+      <itunes:duration>00:29:51</itunes:duration>
+    </item>
     <item>
       <title>2026-12-28 氷点下の朝に問う、政治のルールと暮らしの境界線</title>
       <description>統計不正から国際法益まで、私たちの日常を動かす「制度の裏側」を解き明かす</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261027/radio-2026-10-27.mp3" length="10253325" type="audio/mpeg"/>
       <pubDate>Mon, 26 Oct 2026 21:19:55 +0000</pubDate>
       <itunes:duration>00:28:28</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-26 雨の月曜日、強い言葉と生活実感のあいだを歩く政治学</title>
-      <description>政策のカラクリと「強い言葉」の裏側を見通し、生活者としての判断力を養う</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261026/radio-2026-10-26.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261026/radio-2026-10-26.mp3" length="10989741" type="audio/mpeg"/>
-      <pubDate>Sun, 25 Oct 2026 19:21:09 +0000</pubDate>
-      <itunes:duration>00:30:31</itunes:duration>
     </item>
   </channel>
 </rss>
