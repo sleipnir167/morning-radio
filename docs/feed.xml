@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:52:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:28:22 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2026-12-30 薄曇りの朝に掘り起こす、足下に眠る歴史の地層と記憶</title>
+      <description>国境、地下遺構、数億年前の石、人骨や絵画から読み解く人間と土地の記憶</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261230/radio-2026-12-30.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261230/radio-2026-12-30.mp3" length="10124300" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 22:28:22 +0000</pubDate>
+      <itunes:duration>00:28:07</itunes:duration>
+    </item>
     <item>
       <title>2026-12-29 技術が拓く宇宙の街と、言葉を覚える脳の不思議</title>
       <description>最先端AIから宇宙建築、言語獲得まで、技術と科学が拡張する人間の可能性</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261028/radio-2026-10-28.mp3" length="10092909" type="audio/mpeg"/>
       <pubDate>Tue, 27 Oct 2026 20:58:15 +0000</pubDate>
       <itunes:duration>00:28:02</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-27 霧雨の朝に耳を澄ます、AIの感情と木で創る宇宙の未来</title>
-      <description>先端技術が拓く可能性と倫理の境界線を、人間の実感と足音からたどる旅</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261027/radio-2026-10-27.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261027/radio-2026-10-27.mp3" length="10253325" type="audio/mpeg"/>
-      <pubDate>Mon, 26 Oct 2026 21:19:55 +0000</pubDate>
-      <itunes:duration>00:28:28</itunes:duration>
     </item>
   </channel>
 </rss>
