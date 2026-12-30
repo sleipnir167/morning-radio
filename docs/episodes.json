@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "大晦日の冷雨の中で知る、からだの時計と眠りの再設計",
+    "summary": "大晦日の寒さの中で自分の「睡眠とからだの仕組み」を見つめ直し、一年を整える",
+    "genre": "健康・からだと睡眠",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261231/radio-2026-12-31.mp3",
+    "script_url": "scripts/2026-12-31.md",
+    "size": 11318060,
+    "duration": 1886,
+    "published": "2026-12-30T23:55:11.838411+00:00"
+  },
+  {
     "date": "2026-12-30",
     "title": "薄曇りの朝に掘り起こす、足下に眠る歴史の地層と記憶",
     "summary": "国境、地下遺構、数億年前の石、人骨や絵画から読み解く人間と土地の記憶",
@@ -647,16 +658,5 @@
     "size": 10743213,
     "duration": 1790,
     "published": "2026-10-28T21:19:17.009716+00:00"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "秋晴れの道を踏みしめて聴く、境界と都市が刻んだ歴史の地層",
-    "summary": "人間はいかにして土地に意味を与え、境界を引き、暮らしの場を守ってきたのか",
-    "genre": "歴史・地理の雑学",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261028/radio-2026-10-28.mp3",
-    "script_url": "scripts/2026-10-28.md",
-    "size": 10092909,
-    "duration": 1682,
-    "published": "2026-10-27T20:58:15.626868+00:00"
   }
 ]
