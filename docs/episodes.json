@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "霧雨の元日、遠い国の暮らしと2027年の世界を歩く",
+    "summary": "新年の始まりに、ニュースの背景にある人々の切実な暮らしと文化の価値観を紐解く",
+    "genre": "海外の話題・異文化",
+    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20270101/radio-2027-01-01.mp3",
+    "script_url": "scripts/2027-01-01.md",
+    "size": 10567676,
+    "duration": 1761,
+    "published": "2026-12-31T22:18:57.465983+00:00"
+  },
+  {
     "date": "2026-12-31",
     "title": "大晦日の冷雨の中で知る、からだの時計と眠りの再設計",
     "summary": "大晦日の寒さの中で自分の「睡眠とからだの仕組み」を見つめ直し、一年を整える",
@@ -647,16 +658,5 @@
     "size": 9784749,
     "duration": 1630,
     "published": "2026-10-29T21:27:07.995114+00:00"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "冷たい秋風と眠りの科学、自分のからだの声を聴く朝の散歩道",
-    "summary": "急激な寒暖差の中で、睡眠と栄養の最新科学から自分のからだを守る術を知る",
-    "genre": "健康・からだと睡眠",
-    "audio_url": "https://github.com/sleipnir167/morning-radio/releases/download/ep-20261029/radio-2026-10-29.mp3",
-    "script_url": "scripts/2026-10-29.md",
-    "size": 10743213,
-    "duration": 1790,
-    "published": "2026-10-28T21:19:17.009716+00:00"
   }
 ]

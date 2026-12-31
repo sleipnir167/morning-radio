@@ -8,10 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:55:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:18:57 +0000</lastBuildDate>
     <itunes:author>ナナ</itunes:author>
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2027-01-01 霧雨の元日、遠い国の暮らしと2027年の世界を歩く</title>
+      <description>新年の始まりに、ニュースの背景にある人々の切実な暮らしと文化の価値観を紐解く</description>
+      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20270101/radio-2027-01-01.mp3</guid>
+      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20270101/radio-2027-01-01.mp3" length="10567676" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 22:18:57 +0000</pubDate>
+      <itunes:duration>00:29:21</itunes:duration>
+    </item>
     <item>
       <title>2026-12-31 大晦日の冷雨の中で知る、からだの時計と眠りの再設計</title>
       <description>大晦日の寒さの中で自分の「睡眠とからだの仕組み」を見つめ直し、一年を整える</description>
@@ -483,14 +491,6 @@
       <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261030/radio-2026-10-30.mp3" length="9784749" type="audio/mpeg"/>
       <pubDate>Thu, 29 Oct 2026 21:27:07 +0000</pubDate>
       <itunes:duration>00:27:10</itunes:duration>
-    </item>
-    <item>
-      <title>2026-10-29 冷たい秋風と眠りの科学、自分のからだの声を聴く朝の散歩道</title>
-      <description>急激な寒暖差の中で、睡眠と栄養の最新科学から自分のからだを守る術を知る</description>
-      <guid isPermaLink="false">https://github.com/sleipnir167/morning-radio/releases/download/ep-20261029/radio-2026-10-29.mp3</guid>
-      <enclosure url="https://github.com/sleipnir167/morning-radio/releases/download/ep-20261029/radio-2026-10-29.mp3" length="10743213" type="audio/mpeg"/>
-      <pubDate>Wed, 28 Oct 2026 21:19:17 +0000</pubDate>
-      <itunes:duration>00:29:50</itunes:duration>
     </item>
   </channel>
 </rss>
